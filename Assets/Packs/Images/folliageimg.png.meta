@@ -1,0 +1,1027 @@
+fileFormatVersion: 2
+guid: 27cab18055f40d940a75bd6978591528
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8832847414396282647
+    second: folliageimg_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 16
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: folliageimg_1
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 1165
+        width: 169
+        height: 185
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab65f01de7460754695ca9ee30d40432
+      internalID: -698027647
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_2
+      rect:
+        serializedVersion: 2
+        x: 446
+        y: 1165
+        width: 219
+        height: 208
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0cd3fcc9d339e4c42be536c53711073b
+      internalID: 1808284188
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_4
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 1165
+        width: 205
+        height: 220
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 73a8faf62d87a574988ce26e4e34f609
+      internalID: 2036545464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_5
+      rect:
+        serializedVersion: 2
+        x: 1092
+        y: 1165
+        width: 264
+        height: 251
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5a0d199fe8eae6e4dbd44e1a1ca767ea
+      internalID: 800654279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_9
+      rect:
+        serializedVersion: 2
+        x: 1414
+        y: 1165
+        width: 217
+        height: 249
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9e370d19acf89b4cabe61223be72b5e
+      internalID: -839296828
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_10
+      rect:
+        serializedVersion: 2
+        x: 1733
+        y: 1165
+        width: 196
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ab673271aa6970e4a9b782ef7e181f8b
+      internalID: 52265245
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_11
+      rect:
+        serializedVersion: 2
+        x: 2055
+        y: 1165
+        width: 185
+        height: 247
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 428e4c1881111bc41914d7259bc1fcdc
+      internalID: -1635997616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_13
+      rect:
+        serializedVersion: 2
+        x: 2363
+        y: 1165
+        width: 219
+        height: 248
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 66bdcf372b1daec40bd694b8bdf3a99c
+      internalID: 1031156087
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_14
+      rect:
+        serializedVersion: 2
+        x: 151
+        y: 820
+        width: 183
+        height: 218
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 711bb4717779a0c418098dba14516923
+      internalID: 1515350280
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_16
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 825
+        width: 186
+        height: 213
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9354552a26a60ba41a5aaadcfc05ced4
+      internalID: 301343229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_17
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 825
+        width: 205
+        height: 225
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 856141a680f869242817246209bfee98
+      internalID: -17326310
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_18
+      rect:
+        serializedVersion: 2
+        x: 1098
+        y: 820
+        width: 197
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7568496fc20e054c801f0ded14f96d7
+      internalID: -586884451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_20
+      rect:
+        serializedVersion: 2
+        x: 1409
+        y: 806
+        width: 193
+        height: 212
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9603900f35a00e54094cf804968541c6
+      internalID: 804757679
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_21
+      rect:
+        serializedVersion: 2
+        x: 1729
+        y: 820
+        width: 207
+        height: 233
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1e36e513a587ce4428105a429275909d
+      internalID: 2001626908
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_22
+      rect:
+        serializedVersion: 2
+        x: 2019
+        y: 820
+        width: 216
+        height: 230
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dab1b6ab594943546a0892d485595ef6
+      internalID: -482251942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_23
+      rect:
+        serializedVersion: 2
+        x: 2368
+        y: 820
+        width: 201
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f3be29850b3a2f47a16f9211159a627
+      internalID: 1602739031
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_25
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 576
+        width: 121
+        height: 105
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d6c6f011850f66b48ae6bd639a6f212f
+      internalID: 1695712408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_26
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 576
+        width: 102
+        height: 89
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8f569dd34926d214384e63ab6c88c776
+      internalID: -761224747
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_27
+      rect:
+        serializedVersion: 2
+        x: 576
+        y: 576
+        width: 122
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd35febb115c45743b2192d7b751f043
+      internalID: -766062418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_29
+      rect:
+        serializedVersion: 2
+        x: 794
+        y: 576
+        width: 200
+        height: 117
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 81881b08277b315479b3e327aa486348
+      internalID: 243913339
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_32
+      rect:
+        serializedVersion: 2
+        x: 1079
+        y: 576
+        width: 211
+        height: 110
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed21e708b721f154aa7543b13175ab59
+      internalID: 1002365700
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_35
+      rect:
+        serializedVersion: 2
+        x: 1436
+        y: 444
+        width: 141
+        height: 243
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 47d2230c5c66da44c95db9fc05b1793e
+      internalID: 618150189
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_36
+      rect:
+        serializedVersion: 2
+        x: 1730
+        y: 468
+        width: 192
+        height: 226
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 516e26de5bae92545b16e8da7c6dd5bc
+      internalID: 1968189098
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_38
+      rect:
+        serializedVersion: 2
+        x: 2041
+        y: 468
+        width: 201
+        height: 237
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c3875cabb04740843ae2f6df4e86280d
+      internalID: -1539508228
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_39
+      rect:
+        serializedVersion: 2
+        x: 2373
+        y: 475
+        width: 190
+        height: 224
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a37577411793f0e47a138de3c56ed1db
+      internalID: 829632988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_40
+      rect:
+        serializedVersion: 2
+        x: 168
+        y: 347
+        width: 145
+        height: 130
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 350015a29970da74881e720394cb5417
+      internalID: -2066578673
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_41
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 347
+        width: 244
+        height: 137
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d4ccd421e6bbfbc42a3a9d9ebca81421
+      internalID: 2144989806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_43
+      rect:
+        serializedVersion: 2
+        x: 768
+        y: 352
+        width: 162
+        height: 87
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: aeb459be7ce671349ab00962edaab592
+      internalID: -606522378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_44
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 347
+        width: 273
+        height: 113
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 63f0c0c2d0b89414fb8fec714a4ff3a7
+      internalID: 535578796
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_46
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 101
+        width: 191
+        height: 192
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 46e32e9f02850e94da531f82f2186f87
+      internalID: 347647194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_47
+      rect:
+        serializedVersion: 2
+        x: 422
+        y: 107
+        width: 251
+        height: 160
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c54badda1526d684189fa90ef4adb349
+      internalID: 941875639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_48
+      rect:
+        serializedVersion: 2
+        x: 763
+        y: 118
+        width: 165
+        height: 124
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f97f6b9fad307734d915a60d209c0c5e
+      internalID: 423485322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_49
+      rect:
+        serializedVersion: 2
+        x: 988
+        y: 103
+        width: 341
+        height: 139
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 00576183e6ba9ec41b7fb0aabd195193
+      internalID: -1461577056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_50
+      rect:
+        serializedVersion: 2
+        x: 1443
+        y: 118
+        width: 134
+        height: 209
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1a5a2a71d7f1f74b9a96f0db8b3ec44
+      internalID: -1028536517
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_51
+      rect:
+        serializedVersion: 2
+        x: 1715
+        y: 105
+        width: 228
+        height: 235
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7b48dd6449a494c4db855ce7e3e082f2
+      internalID: 150373160
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_53
+      rect:
+        serializedVersion: 2
+        x: 2035
+        y: 106
+        width: 227
+        height: 236
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed18d8653ac1d00488f1d7362c0a169b
+      internalID: -1972629033
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: folliageimg_54
+      rect:
+        serializedVersion: 2
+        x: 2358
+        y: 102
+        width: 211
+        height: 256
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: de0b47672f269f54c93933f44d0b3b76
+      internalID: -1933665645
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8d460037d080d8f48901a5d8f1d522ed
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      folliageimg_0: -8832847414396282647
+      folliageimg_1: -698027647
+      folliageimg_10: 52265245
+      folliageimg_11: -1635997616
+      folliageimg_12: -881909728
+      folliageimg_13: 1031156087
+      folliageimg_14: 1515350280
+      folliageimg_15: 579226728
+      folliageimg_16: 301343229
+      folliageimg_17: -17326310
+      folliageimg_18: -586884451
+      folliageimg_19: 1851502381
+      folliageimg_2: 1808284188
+      folliageimg_20: 804757679
+      folliageimg_21: 2001626908
+      folliageimg_22: -482251942
+      folliageimg_23: 1602739031
+      folliageimg_24: -765743017
+      folliageimg_25: 1695712408
+      folliageimg_26: -761224747
+      folliageimg_27: -766062418
+      folliageimg_28: 1733643095
+      folliageimg_29: 243913339
+      folliageimg_3: 57610514
+      folliageimg_30: -237148834
+      folliageimg_31: 744919168
+      folliageimg_32: 1002365700
+      folliageimg_33: -826339957
+      folliageimg_34: 808846107
+      folliageimg_35: 618150189
+      folliageimg_36: 1968189098
+      folliageimg_37: -564680459
+      folliageimg_38: -1539508228
+      folliageimg_39: 829632988
+      folliageimg_4: 2036545464
+      folliageimg_40: -2066578673
+      folliageimg_41: 2144989806
+      folliageimg_42: -770798209
+      folliageimg_43: -606522378
+      folliageimg_44: 535578796
+      folliageimg_45: -1030789398
+      folliageimg_46: 347647194
+      folliageimg_47: 941875639
+      folliageimg_48: 423485322
+      folliageimg_49: -1461577056
+      folliageimg_5: 800654279
+      folliageimg_50: -1028536517
+      folliageimg_51: 150373160
+      folliageimg_52: -271085222
+      folliageimg_53: -1972629033
+      folliageimg_54: -1933665645
+      folliageimg_55: -878807957
+      folliageimg_56: -1134917031
+      folliageimg_57: -2129696475
+      folliageimg_58: 1191292934
+      folliageimg_59: -2077759214
+      folliageimg_6: -397529435
+      folliageimg_60: -571676278
+      folliageimg_61: -412774795
+      folliageimg_62: -1842764115
+      folliageimg_63: -485742448
+      folliageimg_64: 217615003
+      folliageimg_65: -844053862
+      folliageimg_66: -860107721
+      folliageimg_67: -492271828
+      folliageimg_68: 1292393677
+      folliageimg_69: 195613060
+      folliageimg_7: -1623377683
+      folliageimg_70: -1387938932
+      folliageimg_71: 554390162
+      folliageimg_72: -1393582217
+      folliageimg_73: 621893238
+      folliageimg_74: 431517272
+      folliageimg_75: 864971730
+      folliageimg_76: 178325253
+      folliageimg_77: 570852827
+      folliageimg_8: -1296509457
+      folliageimg_9: -839296828
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
