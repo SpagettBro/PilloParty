@@ -1,0 +1,305 @@
+fileFormatVersion: 2
+guid: 3074eb3331ec2704c965c06b97e0b133
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6525455658259785102
+    second: cloudsimage_0
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 0
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: cloudsimage_3
+      rect:
+        serializedVersion: 2
+        x: 1716
+        y: 549
+        width: 511
+        height: 399
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7cf123e7ba2643e4da4d038be36b720f
+      internalID: -2096758905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cloudsimage_1
+      rect:
+        serializedVersion: 2
+        x: 75
+        y: 492
+        width: 772
+        height: 542
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 512348ba94d5de643b9cf403f92c8c97
+      internalID: 356386512
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cloudsimage_2
+      rect:
+        serializedVersion: 2
+        x: 931
+        y: 520
+        width: 709
+        height: 417
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d1bc1ef5fa2fcc24f93ef9bf3d0b7c73
+      internalID: -2135965538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: cloudsimage_4
+      rect:
+        serializedVersion: 2
+        x: 2314
+        y: 625
+        width: 323
+        height: 206
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1ec7406d35e28e847831d35ba5c0fb16
+      internalID: 1182098039
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 08316bfa7e615c141b37d45e5aed4946
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":64.0,"y":64.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      cloudsimage_0: 6525455658259785102
+      cloudsimage_1: 356386512
+      cloudsimage_10: 1816532871
+      cloudsimage_11: -1671968386
+      cloudsimage_12: 806696110
+      cloudsimage_13: -1850997574
+      cloudsimage_14: -303957311
+      cloudsimage_15: 558145580
+      cloudsimage_16: -2140364223
+      cloudsimage_17: 789772434
+      cloudsimage_18: 2123316529
+      cloudsimage_19: -1046622853
+      cloudsimage_2: -2135965538
+      cloudsimage_20: -798350536
+      cloudsimage_21: -1823590551
+      cloudsimage_22: 915690952
+      cloudsimage_23: -1343429786
+      cloudsimage_24: -596822934
+      cloudsimage_25: -1931407365
+      cloudsimage_26: -1581696799
+      cloudsimage_27: 1540612470
+      cloudsimage_28: 284397829
+      cloudsimage_29: -423399506
+      cloudsimage_3: -2096758905
+      cloudsimage_30: -213603907
+      cloudsimage_31: 97396523
+      cloudsimage_32: -14660782
+      cloudsimage_33: -473986703
+      cloudsimage_34: -177634240
+      cloudsimage_35: -1070215735
+      cloudsimage_36: -1323704273
+      cloudsimage_37: -227685881
+      cloudsimage_38: 61561162
+      cloudsimage_39: -1458982304
+      cloudsimage_4: 1182098039
+      cloudsimage_40: -1710968527
+      cloudsimage_41: 1892055492
+      cloudsimage_42: 215403467
+      cloudsimage_43: -1225336952
+      cloudsimage_44: -2139568520
+      cloudsimage_45: 121648164
+      cloudsimage_46: 733363320
+      cloudsimage_47: 1705127949
+      cloudsimage_48: -1063659786
+      cloudsimage_49: 595119477
+      cloudsimage_50: 192045794
+      cloudsimage_51: -942010149
+      cloudsimage_52: -457984807
+      cloudsimage_53: 1990086953
+      cloudsimage_54: 368228248
+      cloudsimage_55: -1217858767
+      cloudsimage_56: 125020767
+      cloudsimage_57: -1891240404
+      cloudsimage_58: 724047422
+      cloudsimage_59: 1969151662
+      cloudsimage_60: -220067951
+      cloudsimage_61: 1609105916
+      cloudsimage_62: 1387219193
+      cloudsimage_63: 708558476
+      cloudsimage_64: 1159107660
+      cloudsimage_65: 1372578424
+      cloudsimage_66: -378198183
+      cloudsimage_67: 1727890507
+      cloudsimage_68: -822779801
+      cloudsimage_69: -537932253
+      cloudsimage_7: -1365869984
+      cloudsimage_70: -1466990903
+      cloudsimage_71: 830117497
+      cloudsimage_72: -146429290
+      cloudsimage_73: 2024561520
+      cloudsimage_74: 32964737
+      cloudsimage_75: 390250639
+      cloudsimage_76: -422329329
+      cloudsimage_77: -1305727084
+      cloudsimage_78: 490992329
+      cloudsimage_79: -1010553453
+      cloudsimage_8: -437396123
+      cloudsimage_80: -20466352
+      cloudsimage_81: 1822662587
+      cloudsimage_82: -1449641595
+      cloudsimage_83: -1455635933
+      cloudsimage_9: -696328200
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
